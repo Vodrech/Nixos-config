@@ -106,6 +106,9 @@ imports = [
 		HYPRLAND_CONFIG = "/home/vodrech/.config/hypr/hyprland.lua";
   };
 
+	# Networking
+	programs.firejail.enable = true;
+
   # $ nix search wget
   environment.systemPackages = with pkgs; [
     spotify

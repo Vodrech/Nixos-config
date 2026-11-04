@@ -118,7 +118,7 @@ imports = [
   ];
 
   # Font
-  fonts.fonts = with pkgs; [
+	fonts.packages = with pkgs; [
     nerd-fonts.fira-code
     nerd-fonts.roboto-mono
   ];

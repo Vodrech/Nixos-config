@@ -23,7 +23,6 @@
 		firejail # Networking
 
 		# Necessary
-		opencode # AI Code Agent
     kitty # Terminal
     wget # File Fetcher
     jq # Json Parser

@@ -43,7 +43,7 @@ imports = [
     isNormalUser = true;
     description = "Vodrech";
     uid=1000;
-    extraGroups = [ "networkmanager" "wheel" ];
+			extraGroups = [ "networkmanager" "wheel" "docker"];
     packages = with pkgs; [];
   };
 

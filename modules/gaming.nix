@@ -23,4 +23,14 @@
 		dedicatedServer.openFirewall = true; # Open ports in the firewall for Source Dedicated Server
 		localNetworkGameTransfers.openFirewall = true; # Open ports in the firewall for Steam Local Network Game Transfers
 	};
+
+	programs.obs-studio = {
+    enable = true;
+    # NVIDIA only: needed for the NVENC hardware encoder
+    # package = pkgs.obs-studio.override { cudaSupport = true; };
+    plugins = with pkgs.obs-studio-plugins; [
+      obs-pipewire-audio-capture   # per-app audio capture (e.g. game audio only)
+      # obs-vaapi                  # AMD/Intel: better VAAPI encoder
+    ];
+		};
 }

@@ -166,4 +166,6 @@ imports = [
   services.openssh.enable = true;
   system.stateVersion = "25.11";
 
+	# Maybe remove in future?
+	documentation.doc.enable = false;
 }

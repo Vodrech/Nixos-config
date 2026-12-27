@@ -5,9 +5,10 @@
     cargo # Rust builder
     rustc # Rust Compiler
     nodejs_24 # NoteJS version 24
-    python315 # Python 3.15
+    python3
     gcc
 		docker
+			blender
   ];
 
 	virtualisation.docker = {
